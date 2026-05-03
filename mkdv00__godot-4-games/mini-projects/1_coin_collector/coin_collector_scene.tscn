@@ -1,0 +1,156 @@
+[gd_scene load_steps=3 format=3 uid="uid://d1d1lv0pscwvr"]
+
+[ext_resource type="PackedScene" uid="uid://yftoja462dvr" path="res://1_coin_collector/coin.tscn" id="1_7k04n"]
+[ext_resource type="PackedScene" uid="uid://cte74vspniu3m" path="res://1_coin_collector/player.tscn" id="2_vpvfd"]
+
+[node name="Scene" type="Node2D"]
+
+[node name="Coin" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(288, 247)
+
+[node name="Coin2" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(263, 155)
+
+[node name="Coin3" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(377, 80)
+
+[node name="Coin4" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(534, 130)
+
+[node name="Coin5" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(572, 235)
+
+[node name="Coin6" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(534, 320)
+
+[node name="Coin7" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(388, 333)
+
+[node name="Coin8" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(-44, 275)
+
+[node name="Coin9" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(-69, 183)
+
+[node name="Coin10" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(45, 108)
+
+[node name="Coin11" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(202, 158)
+
+[node name="Coin12" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(240, 263)
+
+[node name="Coin13" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(202, 348)
+
+[node name="Coin14" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(56, 361)
+
+[node name="Coin15" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(64, -48)
+
+[node name="Coin16" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(39, -140)
+
+[node name="Coin17" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(153, -215)
+
+[node name="Coin18" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(310, -165)
+
+[node name="Coin19" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(348, -60)
+
+[node name="Coin20" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(310, 25)
+
+[node name="Coin21" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(164, 38)
+
+[node name="Coin22" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(481, -22)
+
+[node name="Coin23" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(456, -114)
+
+[node name="Coin24" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(570, -189)
+
+[node name="Coin25" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(727, -139)
+
+[node name="Coin26" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(765, -34)
+
+[node name="Coin27" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(727, 51)
+
+[node name="Coin28" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(581, 64)
+
+[node name="Coin29" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(702, 318)
+
+[node name="Coin30" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(677, 226)
+
+[node name="Coin31" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(791, 151)
+
+[node name="Coin32" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(948, 201)
+
+[node name="Coin33" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(986, 306)
+
+[node name="Coin34" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(948, 391)
+
+[node name="Coin35" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(802, 404)
+
+[node name="Coin36" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(504, 575)
+
+[node name="Coin37" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(479, 483)
+
+[node name="Coin38" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(593, 408)
+
+[node name="Coin39" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(750, 458)
+
+[node name="Coin40" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(788, 563)
+
+[node name="Coin41" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(750, 648)
+
+[node name="Coin42" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(604, 661)
+
+[node name="Coin43" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(81, 592)
+
+[node name="Coin44" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(56, 500)
+
+[node name="Coin45" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(170, 425)
+
+[node name="Coin46" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(327, 475)
+
+[node name="Coin47" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(365, 580)
+
+[node name="Coin48" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(327, 665)
+
+[node name="Coin49" parent="." instance=ExtResource("1_7k04n")]
+position = Vector2(181, 678)
+
+[node name="Player" parent="." instance=ExtResource("2_vpvfd")]
+position = Vector2(351, 173)

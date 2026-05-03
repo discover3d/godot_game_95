@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://yhujlyq1c32r"]
+
+[ext_resource type="Texture2D" uid="uid://c0g1higeyx60w" path="res://3_physics/sprites/PhysicsCharacter.png" id="1_5ieo8"]
+[ext_resource type="Script" path="res://3_physics/player.gd" id="1_t8klr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_chyva"]
+
+[node name="Player" type="RigidBody2D"]
+mass = 5.0
+gravity_scale = 0.0
+angular_damp = 1.0
+script = ExtResource("1_t8klr")
+
+[node name="PlayerRenderer" type="Sprite2D" parent="."]
+texture = ExtResource("1_5ieo8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_chyva")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+visible = false
+zoom = Vector2(3, 3)

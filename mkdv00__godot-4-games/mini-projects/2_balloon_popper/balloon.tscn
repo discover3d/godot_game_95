@@ -1,0 +1,21 @@
+[gd_scene load_steps=5 format=3 uid="uid://botbsvw0clim0"]
+
+[ext_resource type="Script" path="res://2_balloon_popper/balloon.gd" id="1_3ff38"]
+[ext_resource type="Material" uid="uid://cliv0w3q0rgni" path="res://2_balloon_popper/balloon.tres" id="2_nsyyb"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_gaijw"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_mf0r5"]
+
+[node name="Balloon" type="Area3D"]
+script = ExtResource("1_3ff38")
+clicks_to_pop = 6
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+material_override = ExtResource("2_nsyyb")
+mesh = SubResource("SphereMesh_gaijw")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("SphereShape3D_mf0r5")
+
+[connection signal="input_event" from="." to="." method="_on_input_event"]

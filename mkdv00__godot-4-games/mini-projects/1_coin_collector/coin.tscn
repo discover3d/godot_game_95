@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3 uid="uid://yftoja462dvr"]
+
+[ext_resource type="Texture2D" uid="uid://c7spc8mic0qw3" path="res://1_coin_collector/sprites/Coin.png" id="1_dlq8e"]
+[ext_resource type="Script" path="res://1_coin_collector/coin.gd" id="2_wa4nb"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_uqpuw"]
+
+[node name="Coin" type="Area2D"]
+script = ExtResource("2_wa4nb")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_dlq8e")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_uqpuw")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

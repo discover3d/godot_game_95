@@ -1,0 +1,67 @@
+[gd_scene load_steps=10 format=3 uid="uid://bk4npquo8aqfi"]
+
+[ext_resource type="Script" path="res://scripts/slime.gd" id="1_kqjvd"]
+[ext_resource type="Texture2D" uid="uid://b18iidc8scb2y" path="res://assets/sprites/slime_green.png" id="1_qk6mf"]
+[ext_resource type="PackedScene" uid="uid://ddu61q6pe307f" path="res://scenes/killzone.tscn" id="2_bgaf2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2k726"]
+atlas = ExtResource("1_qk6mf")
+region = Rect2(0, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g6nn8"]
+atlas = ExtResource("1_qk6mf")
+region = Rect2(24, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wikpf"]
+atlas = ExtResource("1_qk6mf")
+region = Rect2(48, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ygvvj"]
+atlas = ExtResource("1_qk6mf")
+region = Rect2(72, 24, 24, 24)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ky87u"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2k726")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g6nn8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wikpf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ygvvj")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_t0peq"]
+size = Vector2(10, 12)
+
+[node name="Slime" type="Node2D"]
+script = ExtResource("1_kqjvd")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_ky87u")
+autoplay = "default"
+frame_progress = 0.331286
+flip_h = true
+
+[node name="Killzone" parent="." instance=ExtResource("2_bgaf2")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone"]
+position = Vector2(0, 6)
+shape = SubResource("RectangleShape2D_t0peq")
+
+[node name="RayCastLeft" type="RayCast2D" parent="."]
+position = Vector2(0, 5)
+target_position = Vector2(-9, 0)
+
+[node name="RayCastRight" type="RayCast2D" parent="."]
+position = Vector2(0, 5)
+target_position = Vector2(9, 0)

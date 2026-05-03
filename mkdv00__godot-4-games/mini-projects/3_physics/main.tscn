@@ -1,0 +1,259 @@
+[gd_scene load_steps=3 format=3 uid="uid://cip58ycqi64p2"]
+
+[ext_resource type="PackedScene" uid="uid://yhujlyq1c32r" path="res://3_physics/player.tscn" id="1_0yhho"]
+[ext_resource type="PackedScene" uid="uid://ck14iyc7cedjd" path="res://3_physics/crate.tscn" id="2_tgc88"]
+
+[node name="Main" type="Node2D"]
+
+[node name="Player" parent="." instance=ExtResource("1_0yhho")]
+
+[node name="Crates" type="Node2D" parent="."]
+
+[node name="Crate" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-54, -1)
+
+[node name="Crate2" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-54, -31)
+
+[node name="Crate3" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-54, 29)
+
+[node name="Crate4" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-54, -60)
+
+[node name="Crate5" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-54, 62)
+
+[node name="Crate80" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-26, 62)
+
+[node name="Crate81" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(2, 62)
+
+[node name="Crate82" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(27, 62)
+
+[node name="Crate6" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-54, -91)
+
+[node name="Crate7" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-85, -1)
+
+[node name="Crate8" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-85, -31)
+
+[node name="Crate9" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-85, 29)
+
+[node name="Crate10" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-85, -60)
+
+[node name="Crate11" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-85, 62)
+
+[node name="Crate12" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-85, -91)
+
+[node name="Crate13" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-117, -1)
+
+[node name="Crate14" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-117, -31)
+
+[node name="Crate15" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-117, 29)
+
+[node name="Crate16" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-117, -60)
+
+[node name="Crate17" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-117, 62)
+
+[node name="Crate18" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-117, -91)
+
+[node name="Crate19" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-150, -1)
+
+[node name="Crate20" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-150, -31)
+
+[node name="Crate21" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-150, 29)
+
+[node name="Crate22" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-150, -60)
+
+[node name="Crate23" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-150, 62)
+
+[node name="Crate24" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-150, -91)
+
+[node name="Crate25" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-182, -1)
+
+[node name="Crate26" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-182, -31)
+
+[node name="Crate27" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-182, 29)
+
+[node name="Crate28" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-182, -60)
+
+[node name="Crate29" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-182, 62)
+
+[node name="Crate30" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-182, -91)
+
+[node name="Crate31" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-215, -1)
+
+[node name="Crate32" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-215, -31)
+
+[node name="Crate33" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-215, 29)
+
+[node name="Crate34" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-215, -60)
+
+[node name="Crate35" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-215, 62)
+
+[node name="Crate36" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-215, -91)
+
+[node name="Crate37" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(216, -1)
+
+[node name="Crate38" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(216, -31)
+
+[node name="Crate39" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(216, 29)
+
+[node name="Crate40" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(216, -60)
+
+[node name="Crate41" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(216, 62)
+
+[node name="Crate42" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(216, -91)
+
+[node name="Crate43" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(185, -1)
+
+[node name="Crate44" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(185, -31)
+
+[node name="Crate45" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(185, 29)
+
+[node name="Crate46" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(185, -60)
+
+[node name="Crate47" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(185, 62)
+
+[node name="Crate48" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(185, -91)
+
+[node name="Crate49" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(153, -1)
+
+[node name="Crate50" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(153, -31)
+
+[node name="Crate51" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(153, 29)
+
+[node name="Crate52" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(153, -60)
+
+[node name="Crate53" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(153, 62)
+
+[node name="Crate54" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(153, -91)
+
+[node name="Crate55" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(120, -1)
+
+[node name="Crate56" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(120, -31)
+
+[node name="Crate57" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(120, 29)
+
+[node name="Crate58" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(120, -60)
+
+[node name="Crate59" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(120, 62)
+
+[node name="Crate60" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(120, -91)
+
+[node name="Crate61" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(88, -1)
+
+[node name="Crate62" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(88, -31)
+
+[node name="Crate63" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(88, 29)
+
+[node name="Crate64" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(88, -60)
+
+[node name="Crate65" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(88, 62)
+
+[node name="Crate66" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(88, -91)
+
+[node name="Crate67" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(55, -1)
+
+[node name="Crate68" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(55, -31)
+
+[node name="Crate69" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(55, 29)
+
+[node name="Crate83" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(55, 29)
+
+[node name="Crate70" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(55, -60)
+
+[node name="Crate77" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(27, -60)
+
+[node name="Crate78" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-1, -60)
+
+[node name="Crate79" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-26, -60)
+
+[node name="Crate71" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(55, 62)
+
+[node name="Crate72" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(55, -91)
+
+[node name="Crate73" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(27, -91)
+
+[node name="Crate74" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-1, -91)
+
+[node name="Crate75" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-26, -91)
+
+[node name="Crate76" parent="Crates" instance=ExtResource("2_tgc88")]
+position = Vector2(-26, -91)

@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://ck14iyc7cedjd"]
+
+[ext_resource type="Texture2D" uid="uid://dbcurjmpicwlt" path="res://3_physics/sprites/Crate.png" id="1_yo5a1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_m2tq0"]
+
+[node name="Crate" type="RigidBody2D"]
+gravity_scale = 0.0
+
+[node name="CrateRendering" type="Sprite2D" parent="."]
+texture = ExtResource("1_yo5a1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_m2tq0")
